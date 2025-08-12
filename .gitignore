@@ -1,0 +1,45 @@
+# Archivos y carpetas generadas por Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+MemoryCaptures/
+
+# Evitar Asset Store downloads
+[Aa]sset[Ss]tore/
+
+# Evitar configuración de usuario (no necesaria para otros)
+UserSettings/
+
+# Archivos generados por el sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de compilación para WebGL o similares
+[Bb]uild*/
+
+# Carpetas de dependencias externas (si las gestionas fuera de Unity Package Manager)
+Packages/com.unity.package-manager/  
+
+# Ignorar datos de crash y reportes
+sysinfo.txt
+
+# Configuración de IDEs (opcional)
+.vscode/
+.idea/
+
+# Archivos de Visual Studio / MonoDevelop
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Cache de Unity
+/[Uu]ser[Ll]ettings/
